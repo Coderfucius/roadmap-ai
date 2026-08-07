@@ -408,33 +408,44 @@ export default function Home() {
   <div className="text-center">
 
     <h2 className="text-2xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">
-
       Roadmap AI
-
     </h2>
 
     <p className="text-gray-500 mt-3">
-
       Build smarter. Learn faster. Achieve more.
-
     </p>
 
-    <div className="flex justify-center gap-6 mt-6 text-sm text-gray-500">
-
+    <div className="flex justify-center gap-6 mt-6 text-sm text-gray-500 flex-wrap">
       <span>Next.js</span>
-
       <span>React Flow</span>
-
       <span>Groq AI</span>
-
       <span>Tailwind CSS</span>
+    </div>
+
+    <div className="flex justify-center gap-8 mt-8 text-sm text-gray-400">
+
+      <a
+        href="https://github.com/Coderfucius"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="hover:text-purple-400 transition"
+      >
+        GitHub ↗
+      </a>
+
+      <a
+        href="https://linkedin.com/in/aaradhya-verma-1o8"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="hover:text-blue-400 transition"
+      >
+        LinkedIn ↗
+      </a>
 
     </div>
 
     <p className="text-gray-600 text-xs mt-8">
-
-      © 2026 Roadmap AI • Crafted with ❤️
-
+      Built by <span className="text-purple-400 font-medium">Aaradhya Verma</span> • © 2026 Roadmap AI
     </p>
 
   </div>
